@@ -42,7 +42,7 @@
     "husky": "^8.0.3",
     "inquirer": "^8.2.5",
     "lint-staged": "^13.2.2",
-    "nuxt": "3.21.6",
+    "nuxt": "3.21.10",
     "nuxt-config-schema": "^0.4.7",
     "nuxt-icon": "^0.6.10",
     "pinceau": "0.18.10",
